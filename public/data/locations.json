@@ -1,0 +1,434 @@
+[
+  {
+    "id": "vijecnica",
+    "name": "Vijećnica (Sarajevo City Hall)",
+    "category": "cultural",
+    "district": "Centar",
+    "lat": 43.8594,
+    "lng": 18.4316,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Landmark 19th-century city hall. Courtyard and ground-floor exhibition spaces are reachable without steps; the side entrance has a ramp.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "sebilj-bascarsija",
+    "name": "Sebilj & Baščaršija Square",
+    "category": "cultural",
+    "district": "Stari Grad",
+    "lat": 43.8598,
+    "lng": 18.4313,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Historic square with the iconic Sebilj fountain. The main square is flat and step-free, but some side streets are cobbled and uneven.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "gazijosama-dzamija",
+    "name": "Gazi Husrev-beg Mosque",
+    "category": "cultural",
+    "district": "Stari Grad",
+    "lat": 43.8606,
+    "lng": 18.4311,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": true,
+      "accessibleParking": false
+    },
+    "description": "The largest Ottoman-era mosque in Bosnia and Herzegovina. Entrance from the square is step-free and the prayer hall is on a single level.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "latin-most",
+    "name": "Latin Bridge",
+    "category": "cultural",
+    "district": "Stari Grad",
+    "lat": 43.8592,
+    "lng": 18.4268,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Historic footbridge over the Miljacka river. The north-bank approach is paved and level; the bridge deck itself is flat.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "car-dzamija",
+    "name": "Car Mosque (Imperial Mosque)",
+    "category": "cultural",
+    "district": "Stari Grad",
+    "lat": 43.8587,
+    "lng": 18.4285,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Historic mosque near the Latin Bridge with a level entrance from the street.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "nacionalna-biblioteka",
+    "name": "National & University Library of BiH",
+    "category": "education",
+    "district": "Centar",
+    "lat": 43.8585,
+    "lng": 18.4292,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "National library building with a ramp at the side entrance, elevator to all floors and an accessible restroom on the ground floor.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "unsa",
+    "name": "University of Sarajevo",
+    "category": "education",
+    "district": "Stari Grad",
+    "lat": 43.8607,
+    "lng": 18.4237,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": false
+    },
+    "description": "Main university buildings near the Miljacka river. Several faculty buildings have step-free entrances and elevators.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "ukc",
+    "name": "Clinical Center University of Sarajevo (UKC)",
+    "category": "healthcare",
+    "district": "Centar",
+    "lat": 43.8375,
+    "lng": 18.3988,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Main hospital of Bosnia and Herzegovina. Fully accessible entrance, elevators and designated parking spaces.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "dz-centar",
+    "name": "Dom zdravlja Centar (Community Health Center)",
+    "category": "healthcare",
+    "district": "Centar",
+    "lat": 43.857,
+    "lng": 18.423,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": false,
+      "accessibleRestroom": true,
+      "accessibleParking": false
+    },
+    "description": "Neighborhood health center. Users report a ramp at the entrance; please confirm the latest condition.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "dz-novo-sarajevo",
+    "name": "Dom zdravlja Novo Sarajevo",
+    "category": "healthcare",
+    "district": "Novo Sarajevo",
+    "lat": 43.849,
+    "lng": 18.409,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": true,
+      "accessibleParking": false
+    },
+    "description": "Community-reported step-free entrance and accessible restroom on the ground floor.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "aerodrom-sarajevo",
+    "name": "Sarajevo International Airport",
+    "category": "transit",
+    "district": "Hadžići",
+    "lat": 43.8246,
+    "lng": 18.3314,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Terminal with step-free entrances, elevators, accessible restrooms and designated parking spaces.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "autobuska-stanica",
+    "name": "Sarajevo Main Bus Station",
+    "category": "transit",
+    "district": "Novo Sarajevo",
+    "lat": 43.8505,
+    "lng": 18.415,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": false,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Intercity bus hub with level boarding areas and an accessible restroom.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "tram-ferhadija",
+    "name": "Tram Stop: Ferhadija",
+    "category": "transit",
+    "district": "Stari Grad",
+    "lat": 43.8601,
+    "lng": 18.4292,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Low-floor trams serve this stop; boarding is nearly level from the platform.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "tram-ilidza",
+    "name": "Tram Terminus Ilidža",
+    "category": "transit",
+    "district": "Ilidža",
+    "lat": 43.8352,
+    "lng": 18.2425,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Tram terminus with level boarding from the platform.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "maldivani",
+    "name": "Maldivani Shopping Mall",
+    "category": "shopping",
+    "district": "Ilidža",
+    "lat": 43.8345,
+    "lng": 18.244,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Shopping center with ramp, elevator, accessible restrooms and parking.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "skenderija",
+    "name": "Skenderija",
+    "category": "shopping",
+    "district": "Centar",
+    "lat": 43.8545,
+    "lng": 18.4195,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Complex of shops, cafés and the arena. Fully accessible with elevator and ramp.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "cafe-ferhadija",
+    "name": "Cafés on Ferhadija Street",
+    "category": "food",
+    "district": "Centar",
+    "lat": 43.86,
+    "lng": 18.4288,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Several cafés along the pedestrian street have level entrances; the cobblestones outside may be uneven.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "cajdzinica-carsija",
+    "name": "Traditional Tea House, Baščaršija",
+    "category": "food",
+    "district": "Stari Grad",
+    "lat": 43.8602,
+    "lng": 18.4305,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Old-town tea houses with step-free entrances, though interiors are compact.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "obala-cafe",
+    "name": "Riverside Café, Obala Markala",
+    "category": "food",
+    "district": "Centar",
+    "lat": 43.8568,
+    "lng": 18.4172,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Café with a terrace on the riverside promenade; level access from the path.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "opcina-centar",
+    "name": "Općina Centar (Municipal Office)",
+    "category": "government",
+    "district": "Centar",
+    "lat": 43.858,
+    "lng": 18.425,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": false,
+      "accessibleRestroom": true,
+      "accessibleParking": false
+    },
+    "description": "Municipal office with a ramp and accessible restroom on the ground floor.",
+    "verified": false,
+    "source": "community"
+  },
+  {
+    "id": "vrelo-bosine",
+    "name": "Vrelo Bosine Park",
+    "category": "park",
+    "district": "Ilidža",
+    "lat": 43.8276,
+    "lng": 18.2966,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Famous spring park at the foot of Mount Igman. The main path from the entrance is paved and gently graded.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "obala-markala",
+    "name": "Obala Markala Promenade",
+    "category": "park",
+    "district": "Centar",
+    "lat": 43.8565,
+    "lng": 18.418,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Riverside promenade along the Miljacka. Wide, flat walking path connecting several neighborhoods.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "zetra",
+    "name": "Zetra Olympic Hall",
+    "category": "other",
+    "district": "Centar",
+    "lat": 43.8462,
+    "lng": 18.406,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": true,
+      "elevator": true,
+      "accessibleRestroom": true,
+      "accessibleParking": true
+    },
+    "description": "Olympic-era sports hall with accessible entrance, elevator and parking.",
+    "verified": true,
+    "source": "surveyed"
+  },
+  {
+    "id": "glavna-posta",
+    "name": "Main Post Office (Glavna pošta)",
+    "category": "other",
+    "district": "Centar",
+    "lat": 43.8598,
+    "lng": 18.4283,
+    "features": {
+      "stepFreeEntrance": true,
+      "ramp": false,
+      "elevator": false,
+      "accessibleRestroom": false,
+      "accessibleParking": false
+    },
+    "description": "Central post office with a level entrance on the pedestrian side.",
+    "verified": false,
+    "source": "community"
+  }
+]
