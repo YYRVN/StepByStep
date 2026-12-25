@@ -7,9 +7,7 @@ import {
   useState,
 } from 'react'
 
-// Single source of truth for locations, saved places, reviews, requests and confirmations.
-// Seed data comes from a fetched JSON file (Week 7: Fetch API + error handling);
-// everything the user creates lives in localStorage (Week 5: data handling).
+
 
 const LocationContext = createContext(null)
 
@@ -21,7 +19,7 @@ const LS_KEYS = {
   confirmations: 'stepbystep.confirmations.v1',
 }
 
-// A community submission becomes "verified" once it collects this many confirmations.
+
 const VERIFY_THRESHOLD = 2
 
 function readStorage(key, fallback) {
@@ -52,7 +50,6 @@ export function LocationProvider({ children }) {
   const [requests, setRequests] = useState(() => readStorage(LS_KEYS.requests, []))
   const [confirmations, setConfirmations] = useState(() => readStorage(LS_KEYS.confirmations, {}))
 
-  // Fetch the seed dataset, with promise error handling and cancellation.
   useEffect(() => {
     const controller = new AbortController()
     fetch(`${import.meta.env.BASE_URL}data/locations.json`, { signal: controller.signal })
@@ -75,7 +72,6 @@ export function LocationProvider({ children }) {
     return () => controller.abort()
   }, [])
 
-  // Persist every slice of user data as it changes.
   useEffect(() => writeStorage(LS_KEYS.userLocations, userLocations), [userLocations])
   useEffect(() => writeStorage(LS_KEYS.saved, savedIds), [savedIds])
   useEffect(() => writeStorage(LS_KEYS.reviews, reviews), [reviews])

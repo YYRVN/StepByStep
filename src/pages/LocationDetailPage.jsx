@@ -11,7 +11,6 @@ import VerifiedBadge from '../components/VerifiedBadge'
 const fieldClass =
   'mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-200'
 
-// Inline answer form used under every community question.
 function AnswerForm({ requestId }) {
   const { answerRequest } = useLocations()
   const [values, setValues] = useState({ name: '', text: '' })
