@@ -14,7 +14,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-12">
           <h1 className="text-3xl font-bold sm:text-4xl">Know before you go.</h1>
           <p className="mt-3 max-w-2xl text-teal-50">
-            AdımAdım is a community-built map of Sarajevo's accessibility: step-free entrances, ramps,
+            Step by Step is a community-built map of Sarajevo's accessibility: step-free entrances, ramps,
             elevators, accessible restrooms and parking — reported and confirmed by residents who use
             them every day.
           </p>

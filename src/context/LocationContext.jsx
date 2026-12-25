@@ -14,11 +14,11 @@ import {
 const LocationContext = createContext(null)
 
 const LS_KEYS = {
-  userLocations: 'adimadim.userLocations.v1',
-  saved: 'adimadim.saved.v1',
-  reviews: 'adimadim.reviews.v1',
-  requests: 'adimadim.requests.v1',
-  confirmations: 'adimadim.confirmations.v1',
+  userLocations: 'stepbystep.userLocations.v1',
+  saved: 'stepbystep.saved.v1',
+  reviews: 'stepbystep.reviews.v1',
+  requests: 'stepbystep.requests.v1',
+  confirmations: 'stepbystep.confirmations.v1',
 }
 
 // A community submission becomes "verified" once it collects this many confirmations.

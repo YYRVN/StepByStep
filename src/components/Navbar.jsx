@@ -29,7 +29,7 @@ export default function Navbar() {
               <path d="M4 19h5v-5h5v-5h4" />
             </svg>
           </span>
-          AdımAdım
+          Step by Step
         </NavLink>
         <NavLink to="/" className={linkClass} end>
           Home
